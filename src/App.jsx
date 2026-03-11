@@ -43,11 +43,11 @@ const DRIVERS_DATA = [
 ];
 
 const RIDES_DATA = [
-  { id:"R-001", student:"Justice Holy",  driver:"Emeka Okafor", from:"Choba Gate",   to:"Faculty of Law",     fare:300, status:"completed" },
-  { id:"R-002", student:"Sarah James",   driver:"John Peter",   from:"Library",      to:"ICTC",               fare:200, status:"ongoing"   },
-  { id:"R-003", student:"David Amadi",   driver:"Chinedu Obi",  from:"Love Garden",  to:"Delta Park",         fare:250, status:"pending"   },
-  { id:"R-004", student:"Favour Eze",    driver:"Ifeanyi Eze",  from:"ETF Hall",     to:"Computer Science",   fare:150, status:"completed" },
-  { id:"R-005", student:"M. Bello",      driver:"—",            from:"Abuja Hostel", to:"Engineering Faculty",fare:200, status:"cancelled" },
+  { id:"R-001", student:"Justice Fejiro",  driver:"Emeka Okafor", from:"Choba Gate",   to:"Faculty of Law",     fare:300, status:"completed" },
+  { id:"R-002", student:"Austine Yan",   driver:"John Peter",   from:"Library",      to:"ICTC",               fare:200, status:"ongoing"   },
+  { id:"R-003", student:"David Newton",   driver:"Chinedu Obi",  from:"Love Garden",  to:"Delta Park",         fare:250, status:"pending"   },
+  { id:"R-004", student:"Timi Eze",    driver:"Ifeanyi Eze",  from:"ETF Hall",     to:"Computer Science",   fare:150, status:"completed" },
+  { id:"R-005", student:"Gabriel Bello",      driver:"—",            from:"Abuja Hostel", to:"Engineering Faculty",fare:200, status:"cancelled" },
 ];
 
 const STATUS_COLOR = { completed:C.green, ongoing:C.blue, pending:C.amber, cancelled:C.red };
